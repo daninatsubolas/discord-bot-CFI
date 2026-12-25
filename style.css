@@ -1,0 +1,159 @@
+/* ===== Estilo base: fórum dos anos 2000 ===== */
+
+body {
+  background: #e5e5e5;
+  font-family: Verdana, Arial, sans-serif;
+  font-size: 13px;
+  color: #000;
+  margin: 0;
+  padding: 10px;
+}
+
+a { color: #0000ee; }
+a:visited { color: #551a8b; }
+a:hover { color: #d00; }
+
+#wrap {
+  width: 900px;
+  margin: 0 auto;
+  background: #fff;
+  border: 1px solid #999;
+}
+
+/* Cabeçalho */
+.topo {
+  background: #1d3f73;
+  color: #fff;
+  padding: 12px 15px;
+}
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  font-family: Georgia, "Times New Roman", serif;
+}
+.slogan {
+  font-size: 12px;
+  font-style: italic;
+  color: #c9d7ef;
+}
+
+/* Menu superior */
+.menu {
+  background: #3a5f99;
+  padding: 5px 10px;
+  border-top: 1px solid #5a7fb9;
+}
+.menu a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  margin-right: 14px;
+}
+.menu a:hover { text-decoration: underline; }
+
+/* Trilha de navegação ("Você está em") */
+.trilha {
+  background: #f0f0f0;
+  border-bottom: 1px solid #ccc;
+  padding: 5px 10px;
+  font-size: 11px;
+}
+
+/* Barra de título de seção (cabeçalho de categoria) */
+.barra {
+  background: #6b8cc7;
+  color: #fff;
+  font-weight: bold;
+  padding: 5px 10px;
+  border-bottom: 1px solid #4a6fa5;
+}
+
+/* Área de conteúdo */
+.conteudo {
+  padding: 10px;
+}
+
+/* Tabela de tópicos/listas estilo fórum */
+table.forum {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 10px;
+}
+table.forum th {
+  background: #dce6f5;
+  text-align: left;
+  padding: 5px;
+  border: 1px solid #aab;
+  font-size: 12px;
+}
+table.forum td {
+  border: 1px solid #ccc;
+  padding: 6px;
+  vertical-align: top;
+}
+table.forum tr:nth-child(even) td { background: #f7f9fc; }
+
+/* Post estilo fórum: autor à esquerda, texto à direita */
+.post {
+  border: 1px solid #aaa;
+  margin-bottom: 10px;
+  width: 100%;
+  border-collapse: collapse;
+}
+.post .autor {
+  width: 150px;
+  background: #dce6f5;
+  padding: 6px;
+  vertical-align: top;
+  border-right: 1px solid #aaa;
+}
+.post .texto {
+  padding: 8px;
+  vertical-align: top;
+  line-height: 1.5;
+}
+.post .cabecalho {
+  background: #eef3fa;
+  border-bottom: 1px solid #ccc;
+  padding: 4px 8px;
+  font-size: 11px;
+  color: #444;
+}
+
+/* Blocos de código e comandos */
+code, pre {
+  font-family: "Courier New", Courier, monospace;
+  background: #ffffe0;
+  border: 1px dashed #cc9;
+}
+code { padding: 0 3px; }
+pre {
+  padding: 8px;
+  overflow-x: auto;
+}
+
+/* Avisos */
+.aviso {
+  background: #fff8c4;
+  border: 1px solid #d4b000;
+  padding: 6px 10px;
+  margin: 8px 0;
+}
+
+/* Placeholder: destaque para você saber o que editar */
+.placeholder {
+  background: #ffe0e0;
+  color: #900;
+  font-weight: bold;
+  padding: 0 2px;
+}
+
+/* Rodapé */
+.rodape {
+  background: #f0f0f0;
+  border-top: 1px solid #ccc;
+  text-align: center;
+  font-size: 11px;
+  color: #666;
+  padding: 8px;
+}
